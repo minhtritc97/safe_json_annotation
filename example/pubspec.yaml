@@ -1,0 +1,17 @@
+name: safe_type_helpers_example
+description: Example using safe_type_helpers + safe_type_helpers_builder.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  safe_type_helpers:
+    path: ../
+
+dev_dependencies:
+  safe_type_helpers_builder:
+    path: ../../safe_type_helpers_builder
+  build_runner: ^2.4.0
+  test: ^1.25.0

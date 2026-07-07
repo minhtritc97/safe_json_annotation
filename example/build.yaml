@@ -1,0 +1,9 @@
+targets:
+  $default:
+    builders:
+      # Disable the stock json_serializable builder so it can't collide with
+      # ours. Harmless if json_serializable isn't declared; required if it is.
+      json_serializable:
+        enabled: false
+      safe_type_helpers_builder:safe_json_serializable:
+        enabled: true
