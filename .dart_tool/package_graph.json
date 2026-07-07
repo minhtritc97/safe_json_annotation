@@ -1,10 +1,10 @@
 {
   "roots": [
-    "safe_type_helpers"
+    "safe_json_annotation"
   ],
   "packages": [
     {
-      "name": "safe_type_helpers",
+      "name": "safe_json_annotation",
       "version": "0.1.0",
       "dependencies": [
         "json_annotation"

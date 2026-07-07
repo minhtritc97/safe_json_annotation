@@ -1,4 +1,4 @@
-import 'package:safe_type_helpers/safe_type_helpers.dart'; // JsonSerializable + safe* helpers
+import 'package:safe_json_annotation/safe_json_annotation.dart'; // JsonSerializable + safe* helpers
 
 part 'models.g.dart';
 

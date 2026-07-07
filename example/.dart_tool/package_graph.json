@@ -1,17 +1,17 @@
 {
   "roots": [
-    "safe_type_helpers_example"
+    "safe_json_serializable_example"
   ],
   "packages": [
     {
-      "name": "safe_type_helpers_example",
+      "name": "safe_json_serializable_example",
       "version": "1.0.0",
       "dependencies": [
-        "safe_type_helpers"
+        "safe_json_annotation"
       ],
       "devDependencies": [
         "build_runner",
-        "safe_type_helpers_builder",
+        "safe_json_serializable",
         "test"
       ]
     },
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "name": "safe_type_helpers_builder",
+      "name": "safe_json_serializable",
       "version": "0.1.0",
       "dependencies": [
         "analyzer",
@@ -93,7 +93,7 @@
       ]
     },
     {
-      "name": "safe_type_helpers",
+      "name": "safe_json_annotation",
       "version": "0.1.0",
       "dependencies": [
         "json_annotation"

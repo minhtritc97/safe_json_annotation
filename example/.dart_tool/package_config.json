@@ -230,14 +230,14 @@
       "languageVersion": "3.6"
     },
     {
-      "name": "safe_type_helpers",
+      "name": "safe_json_annotation",
       "rootUri": "../../",
       "packageUri": "lib/",
       "languageVersion": "3.8"
     },
     {
-      "name": "safe_type_helpers_builder",
-      "rootUri": "../../../safe_type_helpers_builder",
+      "name": "safe_json_serializable",
+      "rootUri": "../../../safe_json_serializable",
       "packageUri": "lib/",
       "languageVersion": "3.8"
     },
@@ -392,7 +392,7 @@
       "languageVersion": "3.4"
     },
     {
-      "name": "safe_type_helpers_example",
+      "name": "safe_json_serializable_example",
       "rootUri": "../",
       "packageUri": "lib/",
       "languageVersion": "3.8"

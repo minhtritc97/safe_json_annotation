@@ -1,4 +1,4 @@
-import 'package:safe_type_helpers_example/models.dart';
+import 'package:safe_json_serializable_example/models.dart';
 import 'package:test/test.dart';
 
 void main() {

@@ -1,10 +1,10 @@
-name: safe_type_helpers
+name: safe_json_annotation
 description: >-
-  Crash-safe fromJson for json_serializable. Tolerant parsing (String<->int,
-  wrong-shape nested/lists) so backend type changes never crash your app.
+  Runtime companion for safe_json_serializable — tolerant parse helpers and a
+  re-export of json_annotation, so backend type changes never crash fromJson.
 version: 0.1.0
-repository: https://github.com/minhtritc97/safe_type_helpers
-issue_tracker: https://github.com/minhtritc97/safe_type_helpers/issues
+repository: https://github.com/minhtritc97/safe_json_serializable
+issue_tracker: https://github.com/minhtritc97/safe_json_serializable/issues
 topics:
   - json
   - serialization

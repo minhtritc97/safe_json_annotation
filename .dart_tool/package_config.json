@@ -296,7 +296,7 @@
       "languageVersion": "3.4"
     },
     {
-      "name": "safe_type_helpers",
+      "name": "safe_json_annotation",
       "rootUri": "../",
       "packageUri": "lib/",
       "languageVersion": "3.8"

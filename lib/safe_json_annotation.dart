@@ -63,5 +63,5 @@ Map<String, dynamic> asStringMap(Object? v) => Map<String, dynamic>.from(v as Ma
 /// has no `@JsonKey(defaultValue:)`. Fail-fast instead of silently inventing a
 /// value. The generated code calls this in the `?? failParse(...)` position.
 Never failParse(Object? raw, String type) => throw FormatException(
-      'safe_type_helpers: cannot parse required $type from: $raw',
+      'safe_json_serializable: cannot parse required $type from: $raw',
     );

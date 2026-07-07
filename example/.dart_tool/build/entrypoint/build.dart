@@ -6,16 +6,13 @@ import 'package:build_runner/src/build_plan/builder_factories.dart'
     as _build_runner;
 import 'package:build_runner/src/bootstrap/processes.dart' as _build_runner;
 import 'package:json_serializable/builder.dart' as _i1;
-import 'package:safe_type_helpers_builder/safe_type_helpers_builder.dart'
-    as _i2;
+import 'package:safe_json_serializable/safe_json_serializable.dart' as _i2;
 import 'package:source_gen/builder.dart' as _i3;
 
 final _builderFactories = _build_runner.BuilderFactories(
   {
     'json_serializable:json_serializable': [_i1.jsonSerializable],
-    'safe_type_helpers_builder:safe_json_serializable': [
-      _i2.safeJsonSerializable
-    ],
+    'safe_json_serializable:safe_json_serializable': [_i2.safeJsonSerializable],
     'source_gen:combining_builder': [_i3.combiningBuilder],
   },
   postProcessBuilderFactories: {
