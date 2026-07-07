@@ -7,3 +7,7 @@ targets:
         enabled: false
       safe_json_serializable:safe_json_serializable:
         enabled: true
+        # json_serializable options + generate_for go HERE, e.g.:
+        # options:
+        #   explicit_to_json: true
+        #   field_rename: snake

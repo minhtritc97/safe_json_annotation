@@ -88,6 +88,7 @@
       "dependencies": [
         "analyzer",
         "build",
+        "json_annotation",
         "json_serializable",
         "source_gen"
       ]
