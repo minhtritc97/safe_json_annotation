@@ -311,14 +311,14 @@ packages:
       path: ".."
       relative: true
     source: path
-    version: "0.1.0"
+    version: "0.2.0"
   safe_json_serializable:
     dependency: "direct dev"
     description:
       path: "../../safe_json_serializable"
       relative: true
     source: path
-    version: "0.1.0"
+    version: "0.2.0"
   shelf:
     dependency: transitive
     description:

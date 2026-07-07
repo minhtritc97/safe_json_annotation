@@ -2,7 +2,7 @@ name: safe_json_annotation
 description: >-
   Runtime companion for safe_json_serializable — tolerant parse helpers and a
   re-export of json_annotation, so backend type changes never crash fromJson.
-version: 0.1.0
+version: 0.2.0
 repository: https://github.com/minhtritc97/safe_json_serializable
 issue_tracker: https://github.com/minhtritc97/safe_json_serializable/issues
 topics:
