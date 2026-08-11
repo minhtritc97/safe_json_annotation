@@ -13,10 +13,10 @@ README][pkg] for full setup and behaviour.
 
 ```yaml
 dependencies:
-  safe_json_annotation: ^0.2.0
+  safe_json_annotation: ^0.2.1
 
 dev_dependencies:
-  safe_json_serializable: ^0.2.0
+  safe_json_serializable: ^0.2.1
   build_runner: ^2.4.0
 ```
 
