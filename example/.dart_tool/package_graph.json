@@ -84,7 +84,7 @@
     },
     {
       "name": "safe_json_serializable",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "dependencies": [
         "analyzer",
         "build",
@@ -95,7 +95,7 @@
     },
     {
       "name": "safe_json_annotation",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "dependencies": [
         "json_annotation"
       ]
