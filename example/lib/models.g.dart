@@ -37,3 +37,27 @@ Map<String, dynamic> _$UserToJson(User instance) => <String, dynamic>{
   'scores': instance.scores,
   'home': instance.home,
 };
+
+Team _$TeamFromJson(Map<String, dynamic> json) => Team(
+  counts: (json['counts'] is List
+      ? [
+          for (final e in (json['counts'] as List))
+            (safeInt(e) ?? failParse(e, 'int')),
+        ]
+      : <int>[]),
+  members: (json['members'] is List
+      ? [
+          for (final e in (json['members'] as List))
+            (e is Map ? Address.fromJson(asStringMap(e)) : null),
+        ]
+      : <Address?>[]),
+  lead: (json['lead'] is Map
+      ? Address.fromJson(asStringMap(json['lead']))
+      : failParse(json['lead'], 'Address')),
+);
+
+Map<String, dynamic> _$TeamToJson(Team instance) => <String, dynamic>{
+  'counts': instance.counts,
+  'members': instance.members,
+  'lead': instance.lead,
+};

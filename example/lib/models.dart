@@ -36,3 +36,17 @@ class User {
   factory User.fromJson(Map<String, dynamic> json) => _$UserFromJson(json);
   Map<String, dynamic> toJson() => _$UserToJson(this);
 }
+
+/// Covers the non-nullable *collection* rules, which differ from scalars: a
+/// missing/garbage list degrades to empty rather than throwing.
+@JsonSerializable()
+class Team {
+  final List<int> counts; // non-null list, non-null elements -> [] on bad data
+  final List<Address?> members; // non-null list, nullable elements -> []
+  final Address lead; // non-null model -> still fail-fast
+
+  Team({required this.counts, required this.members, required this.lead});
+
+  factory Team.fromJson(Map<String, dynamic> json) => _$TeamFromJson(json);
+  Map<String, dynamic> toJson() => _$TeamToJson(this);
+}
